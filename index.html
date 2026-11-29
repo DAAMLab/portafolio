@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio de Diego — Backend Developer con Python, Flask y SQL Server aplicado a logística." />
+  <meta property="og:title" content="Diego | Backend Developer" />
+  <meta property="og:description" content="Proyectos de backend, ingeniería de datos y logística." />
+  <meta property="og:type" content="website" />
+  <title>Diego | Backend Developer</title>
+
+  <!-- Google Fonts: Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome (íconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__logo">&lt;Diego /&gt;</a>
+
+      <nav class="navbar__links" id="navLinks" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#stack">Stack</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero__content">
+      <p class="hero__greeting">Hola, soy</p>
+      <h1 class="hero__name">Diego</h1>
+      <h2 class="hero__title">
+        <span class="hero__typed" id="typedText"></span><span class="hero__cursor">|</span>
+      </h2>
+      <p class="hero__description">
+        Desarrollador backend junior enfocado en construir APIs robustas,
+        pipelines de datos y soluciones que optimizan procesos logísticos.
+      </p>
+      <div class="hero__cta">
+        <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+        <a href="#contacto" class="btn btn--outline">Contacto</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE MÍ ===== -->
+  <section id="sobre-mi" class="section sobre-mi">
+    <div class="container">
+      <h2 class="section__title">Sobre mí</h2>
+      <div class="sobre-mi__grid">
+        <div class="sobre-mi__photo">
+          <img src="assets\img\profile.jpeg" alt="Foto de Diego" class="profile-img" />
+        </div>
+        <div class="sobre-mi__text">
+          <p>
+            Soy un desarrollador backend junior apasionado por transformar datos en decisiones.
+            Me especializo en <strong>Python y Flask</strong> para construir APIs REST, y en
+            <strong>SQL Server</strong> para diseñar y optimizar bases de datos relacionales aplicadas a logística.
+          </p>
+          <p>
+            Actualmente enfocado en ingeniería de datos: desde la extracción y limpieza de datos
+            hasta la construcción de pipelines que alimentan reportes operativos en tiempo real.
+          </p>
+          <ul class="sobre-mi__skills">
+            <li><i class="fa-solid fa-check-circle"></i> Diseño de APIs REST con Flask</li>
+            <li><i class="fa-solid fa-check-circle"></i> Modelado y consultas en SQL Server</li>
+            <li><i class="fa-solid fa-check-circle"></i> ETL / pipelines de datos con Python</li>
+            <li><i class="fa-solid fa-check-circle"></i> Integración de sistemas logísticos</li>
+            <li><i class="fa-solid fa-check-circle"></i> Control de versiones con Git</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROYECTOS ===== -->
+  <section id="proyectos" class="section proyectos">
+    <div class="container">
+      <h2 class="section__title">Proyectos</h2>
+      <div class="proyectos__grid">
+
+        <!-- Proyecto 1 -->
+        <article class="project-card">
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <div class="project-card__links">
+              <a href="#" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="#" target="_blank" rel="noopener" aria-label="Ver demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">API de Seguimiento Logístico</h3>
+          <p class="project-card__description">
+            API REST para rastrear el estado de envíos en tiempo real. Gestiona pedidos,
+            rutas y actualizaciones de estado mediante endpoints documentados con Swagger.
+            Integra notificaciones automáticas ante retrasos detectados.
+          </p>
+          <ul class="project-card__stack">
+            <li>Python</li>
+            <li>Flask</li>
+            <li>SQL Server</li>
+            <li>SQLAlchemy</li>
+            <li>Swagger</li>
+          </ul>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="project-card">
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="fa-solid fa-chart-bar"></i></div>
+            <div class="project-card__links">
+              <a href="#" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="#" target="_blank" rel="noopener" aria-label="Ver demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Pipeline ETL — KPIs de Inventario</h3>
+          <p class="project-card__description">
+            Pipeline de ingeniería de datos que extrae información de múltiples fuentes (ERP, hojas de cálculo),
+            la transforma y la carga en un data warehouse en SQL Server. Genera reportes
+            automáticos de KPIs de inventario y rotación de stock.
+          </p>
+          <ul class="project-card__stack">
+            <li>Python</li>
+            <li>Pandas</li>
+            <li>SQL Server</li>
+            <li>T-SQL</li>
+            <li>Scheduled Tasks</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STACK ===== -->
+  <section id="stack" class="section stack">
+    <div class="container">
+      <h2 class="section__title">Stack tecnológico</h2>
+      <div class="stack__grid">
+        <div class="stack-item">
+          <i class="fa-brands fa-python"></i>
+          <span>Python</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-solid fa-flask"></i>
+          <span>Flask</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-solid fa-database"></i>
+          <span>SQL Server</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-solid fa-table"></i>
+          <span>T-SQL</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-solid fa-code-branch"></i>
+          <span>Git</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-solid fa-file-csv"></i>
+          <span>Pandas</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-solid fa-network-wired"></i>
+          <span>REST APIs</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-solid fa-box-archive"></i>
+          <span>ETL / Pipelines</span>
+        </div>
+        <div class="stack-item">
+          <i class="fa-brands fa-linux"></i>
+          <span>Linux</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section id="contacto" class="section contacto">
+    <div class="container">
+      <h2 class="section__title">Contacto</h2>
+      <p class="contacto__subtitle">
+        ¿Tienes un proyecto o una oportunidad en mente? Escríbeme.
+      </p>
+      <div class="contacto__links">
+        <a href="https://github.com/DAAMLab" target="_blank" rel="noopener" class="contact-link" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/diego-alejandro-anguiano-morales-299351344/" target="_blank" rel="noopener" class="contact-link" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="mailto:diego24.dam31@gmail.com" class="contact-link" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>Diseñado y desarrollado por Diego &mdash; <span id="year"></span></p>
+  </footer>
+
+  <!-- Scripts propios -->
+  <script src="js/main.js"></script>
+</body>
+</html>
