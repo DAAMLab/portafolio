@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portafolio de Diego — Backend Developer con Python, Flask y SQL Server aplicado a logística." />
-  <meta property="og:title" content="Diego | Backend Developer" />
+  <meta name="description" content="Portafolio de Diego — Backend &amp; Data Developer con Python, Flask y SQL Server aplicado a logística." />
+  <meta property="og:title" content="Diego | Backend &amp; Data Developer" />
   <meta property="og:description" content="Proyectos de backend, ingeniería de datos y logística." />
   <meta property="og:type" content="website" />
-  <title>Diego | Backend Developer</title>
+  <title>Diego | Backend &amp; Data Developer</title>
 
   <!-- Google Fonts: Space Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -27,36 +27,44 @@
     <div class="navbar__container">
       <a href="#hero" class="navbar__logo">&lt;Diego /&gt;</a>
 
-      <nav class="navbar__links" id="navLinks" aria-label="Navegación principal">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#stack">Stack</a>
-        <a href="#contacto">Contacto</a>
+      <nav class="navbar__links" id="navLinks" aria-label="Navegación principal" data-i18n-aria="nav.aria">
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
       </nav>
 
-      <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="navbar__actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria">
+          <span data-lang="es">ES</span><span class="lang-toggle__sep">/</span><span data-lang="en">EN</span>
+        </button>
+
+        <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" data-i18n-aria="nav.menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <!-- ===== HERO ===== -->
   <section id="hero" class="hero">
     <div class="hero__content">
-      <p class="hero__greeting">Hola, soy</p>
+      <p class="hero__greeting" data-i18n="hero.greeting">Hola, soy</p>
       <h1 class="hero__name">Diego</h1>
-      <h2 class="hero__title">
+      <h2 class="hero__role">Backend &amp; Data Developer</h2>
+      <p class="hero__title" aria-hidden="true">
         <span class="hero__typed" id="typedText"></span><span class="hero__cursor">|</span>
-      </h2>
-      <p class="hero__description">
-        Desarrollador backend junior enfocado en construir APIs robustas,
+      </p>
+      <p class="hero__description" data-i18n="hero.description">
+        Desarrollador junior enfocado en backend y datos: construyo APIs robustas,
         pipelines de datos y soluciones que optimizan procesos logísticos.
       </p>
       <div class="hero__cta">
-        <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
-        <a href="#contacto" class="btn btn--outline">Contacto</a>
+        <a href="#proyectos" class="btn btn--primary" data-i18n="hero.ctaProjects">Ver proyectos</a>
+        <a href="#contacto" class="btn btn--outline" data-i18n="hero.ctaContact">Contacto</a>
       </div>
     </div>
     <div class="hero__scroll-indicator" aria-hidden="true">
@@ -67,29 +75,94 @@
   <!-- ===== SOBRE MÍ ===== -->
   <section id="sobre-mi" class="section sobre-mi">
     <div class="container">
-      <h2 class="section__title">Sobre mí</h2>
+      <h2 class="section__title" data-i18n="about.title">Sobre mí</h2>
       <div class="sobre-mi__grid">
         <div class="sobre-mi__photo">
-          <img src="assets\img\profile.jpeg" alt="Foto de Diego" class="profile-img" />
+          <img src="assets\img\profile.jpeg" alt="Foto de Diego" data-i18n-alt="about.photoAlt" class="profile-img" />
         </div>
         <div class="sobre-mi__text">
-          <p>
-            Soy un desarrollador backend junior apasionado por transformar datos en decisiones.
-            Me especializo en <strong>Python y Flask</strong> para construir APIs REST, y en
-            <strong>SQL Server</strong> para diseñar y optimizar bases de datos relacionales aplicadas a logística.
+          <p data-i18n="about.p1">
+            Soy <strong>Ingeniero en Sistemas Computacionales</strong> con interés en el desarrollo backend y los datos,
+            apasionado por transformar datos en decisiones.
+            Trabajo con <strong>Python</strong> (Flask, FastAPI, Pandas, Plotly Dash) y con
+            <strong>SQL Server</strong> para construir herramientas aplicadas a la operación logística.
           </p>
-          <p>
-            Actualmente enfocado en ingeniería de datos: desde la extracción y limpieza de datos
-            hasta la construcción de pipelines que alimentan reportes operativos en tiempo real.
+          <p data-i18n="about.p2">
+            Actualmente soy <strong>Becario de Desarrollo y Datos en Levi Strauss &amp; Co.</strong> (vía ProMeritum),
+            donde desarrollo módulos del LMS y el dashboard
+            de productividad UPH/CPH de las áreas operativas.
           </p>
           <ul class="sobre-mi__skills">
-            <li><i class="fa-solid fa-check-circle"></i> Diseño de APIs REST con Flask</li>
-            <li><i class="fa-solid fa-check-circle"></i> Modelado y consultas en SQL Server</li>
-            <li><i class="fa-solid fa-check-circle"></i> ETL / pipelines de datos con Python</li>
-            <li><i class="fa-solid fa-check-circle"></i> Integración de sistemas logísticos</li>
-            <li><i class="fa-solid fa-check-circle"></i> Control de versiones con Git</li>
+            <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about.s1">Desarrollo y optimización de módulos del LMS</span></li>
+            <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about.s2">Vistas y Stored Procedures en SQL Server</span></li>
+            <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about.s3">Dashboards de productividad UPH/CPH</span></li>
+            <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about.s4">CI/CD con GitHub Actions y pruebas E2E</span></li>
+            <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about.s5">Control de versiones con Git y GitHub</span></li>
+            <li><i class="fa-solid fa-check-circle"></i> <span data-i18n="about.s6">Metodologías Scrum / ágiles</span></li>
           </ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCIA ===== -->
+  <section id="experiencia" class="section experiencia">
+    <div class="container">
+      <h2 class="section__title" data-i18n="exp.title">Experiencia</h2>
+      <div class="timeline">
+
+        <!-- Levi Strauss & Co. -->
+        <article class="exp-card">
+          <header class="exp-card__header">
+            <div>
+              <h3 class="exp-card__role" data-i18n="exp.levi.role">Becario de Desarrollo y Datos</h3>
+              <p class="exp-card__company">Levi Strauss &amp; Co. <span data-i18n="exp.levi.via">(vía ProMeritum)</span></p>
+            </div>
+            <span class="exp-card__date" data-i18n="exp.levi.date">Dic 2025 – Actualidad</span>
+          </header>
+
+          <h4 class="exp-card__subtitle" data-i18n="exp.levi.dashTitle">Dashboard de productividad</h4>
+          <ul class="exp-card__list">
+            <li data-i18n="exp.levi.dash1">Automaticé el reporte mensual de bonos con un Stored Procedure en SQL Server: <strong>~62% menos tiempo</strong> de generación en SQL Server y <strong>hasta ~98%</strong> consultando desde el dashboard con caché.</li>
+            <li data-i18n="exp.levi.dash2">Desarrollé la primera versión del dashboard UPH/CPH, con vistas en SQL Server por área, y lo amplié con <strong>4 nuevos módulos</strong> operativos (control de empaque, carga de reportes externos, embarques y catálogo de clientes) con su modelo de datos.</li>
+          </ul>
+
+          <h4 class="exp-card__subtitle" data-i18n="exp.levi.lmsTitle">LMS</h4>
+          <ul class="exp-card__list">
+            <li data-i18n="exp.levi.lms1">Llevé el LMS a nivel <strong>LATAM</strong>: traduje sus pantallas y capacité a usuarios finales.</li>
+            <li data-i18n="exp.levi.lms2">Desarrollé y optimicé <strong>5 módulos</strong> del LMS, entre ellos la planeación con matcheo automático entre reportes, y diseñé el rastreo de tarimas por ID de tarima/cartón para el área de tráfico.</li>
+            <li data-i18n="exp.levi.lms3">Implementé CI/CD con GitHub Actions y pruebas end-to-end que validan el sistema antes de publicar, con despliegues semiautomáticos.</li>
+          </ul>
+        </article>
+
+        <!-- Golifly -->
+        <article class="exp-card">
+          <header class="exp-card__header">
+            <div>
+              <h3 class="exp-card__role" data-i18n="exp.golifly.role">Becario de Programación</h3>
+              <p class="exp-card__company">Golifly <span>(startup)</span></p>
+            </div>
+            <span class="exp-card__date" data-i18n="exp.golifly.date">Sep – Nov 2025</span>
+          </header>
+          <ul class="exp-card__list">
+            <li data-i18n="exp.golifly.1">Desarrollé de principio a fin (interfaz y lógica) una app móvil multiplataforma en FlutterFlow, con un algoritmo de recomendación basado en reglas de negocio.</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <h3 class="experiencia__subtitle" data-i18n="edu.title">Educación</h3>
+      <div class="timeline">
+        <article class="exp-card">
+          <header class="exp-card__header">
+            <div>
+              <h3 class="exp-card__role" data-i18n="edu.degree">Ingeniería en Sistemas Computacionales</h3>
+              <p class="exp-card__company">Universidad del Valle de México (UVM) <span>— Campus Hispano</span></p>
+            </div>
+            <span class="exp-card__date" data-i18n="edu.date">Egresado julio 2026</span>
+          </header>
+          <p class="exp-card__note" data-i18n="edu.note">En trámite de titulación.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -97,34 +170,32 @@
   <!-- ===== PROYECTOS ===== -->
   <section id="proyectos" class="section proyectos">
     <div class="container">
-      <h2 class="section__title">Proyectos</h2>
+      <h2 class="section__title" data-i18n="projects.title">Proyectos</h2>
       <div class="proyectos__grid">
 
         <!-- Proyecto 1 -->
         <article class="project-card">
           <div class="project-card__header">
             <div class="project-card__icon"><i class="fa-solid fa-truck-fast"></i></div>
-            <div class="project-card__links">
-              <a href="#" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="#" target="_blank" rel="noopener" aria-label="Ver demo">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
           </div>
-          <h3 class="project-card__title">API de Seguimiento Logístico</h3>
-          <p class="project-card__description">
-            API REST para rastrear el estado de envíos en tiempo real. Gestiona pedidos,
-            rutas y actualizaciones de estado mediante endpoints documentados con Swagger.
-            Integra notificaciones automáticas ante retrasos detectados.
+          <h3 class="project-card__title" data-i18n="projects.lms.title">LMS — Centro de Distribución</h3>
+          <p class="project-card__description" data-i18n="projects.lms.desc">
+            Módulos del LMS que desarrollé y optimicé en mis prácticas: registro de actividades, arranque y cierre,
+            planeación con matcheo automático entre reportes, mapa y rastreo de tarimas por ID de tarima/cartón,
+            y citas al CEDI con confirmación automática por correo. Pantallas traducidas para uso a nivel LATAM,
+            con validación en GitHub Actions y pruebas end-to-end antes de publicar.
           </p>
           <ul class="project-card__stack">
             <li>Python</li>
             <li>Flask</li>
             <li>SQL Server</li>
-            <li>SQLAlchemy</li>
-            <li>Swagger</li>
+            <li>Pandas</li>
+            <li>JavaScript</li>
+            <li>HTML/CSS</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>GitHub Actions</li>
+            <li data-i18n="projects.lms.e2e">Pruebas E2E</li>
           </ul>
         </article>
 
@@ -132,23 +203,24 @@
         <article class="project-card">
           <a href="https://daamlab.github.io/dashboard-demo/" target="_blank" rel="noopener" class="project-card__preview">
             <img src="assets/img/dashboard-uph.png" width="1776" height="1110" loading="lazy"
-                 alt="Captura del dashboard: reporte global de productividad con KPIs, cumplimiento por proceso y tendencia semanal por área" />
+                 alt="Captura del dashboard: reporte global de productividad con KPIs, cumplimiento por proceso y tendencia semanal por área"
+                 data-i18n-alt="projects.dash.imgAlt" />
           </a>
           <div class="project-card__header">
             <div class="project-card__icon"><i class="fa-solid fa-chart-bar"></i></div>
             <div class="project-card__links">
-              <a href="https://github.com/DAAMLab/dashboard-demo" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+              <a href="https://github.com/DAAMLab/dashboard-demo" target="_blank" rel="noopener" aria-label="Ver código en GitHub" data-i18n-aria="projects.codeAria">
                 <i class="fa-brands fa-github"></i>
               </a>
-              <a href="https://daamlab.github.io/dashboard-demo/" target="_blank" rel="noopener" aria-label="Ver demo">
+              <a href="https://daamlab.github.io/dashboard-demo/" target="_blank" rel="noopener" aria-label="Ver demo" data-i18n-aria="projects.demoAria">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
             </div>
           </div>
-          <h3 class="project-card__title">Dashboard de Productividad UPH / CPH</h3>
-          <p class="project-card__description">
+          <h3 class="project-card__title" data-i18n="projects.dash.title">Dashboard de Productividad UPH / CPH</h3>
+          <p class="project-card__description" data-i18n="projects.dash.desc">
             Dashboard de productividad por área para un centro de distribución, basado en la herramienta que
-            desarrollé en mis prácticas. Calcula UPH y CPH, metas, elegibilidad de bono, paros 80-20 y tendencias,
+            desarrollé en mis prácticas y que se usa a nivel LATAM. Calcula UPH y CPH, metas, elegibilidad de bono y tendencias,
             con filtros por mes natural y fiscal. Demo pública con datos ficticios generados por script.
           </p>
           <ul class="project-card__stack">
@@ -167,57 +239,84 @@
   <!-- ===== STACK ===== -->
   <section id="stack" class="section stack">
     <div class="container">
-      <h2 class="section__title">Stack tecnológico</h2>
-      <div class="stack__grid">
-        <div class="stack-item">
-          <i class="fa-brands fa-python"></i>
-          <span>Python</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-solid fa-flask"></i>
-          <span>Flask</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-solid fa-database"></i>
-          <span>SQL Server</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-solid fa-table"></i>
-          <span>T-SQL</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-solid fa-code-branch"></i>
-          <span>Git</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-brands fa-github"></i>
-          <span>GitHub</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-solid fa-file-csv"></i>
-          <span>Pandas</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-solid fa-network-wired"></i>
-          <span>REST APIs</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-solid fa-box-archive"></i>
-          <span>ETL / Pipelines</span>
-        </div>
-        <div class="stack-item">
-          <i class="fa-brands fa-linux"></i>
-          <span>Linux</span>
+      <h2 class="section__title" data-i18n="stack.title">Stack tecnológico</h2>
+
+      <div class="stack__group">
+        <h3 class="stack__group-title" data-i18n="stack.languages">Lenguajes</h3>
+        <div class="stack__grid">
+          <div class="stack-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+          <div class="stack-item"><i class="fa-brands fa-java"></i><span>Java <small data-i18n="stack.javaLevel">(conocimientos generales)</small></span></div>
+          <div class="stack-item"><i class="fa-solid fa-database"></i><span>SQL</span></div>
+          <div class="stack-item"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+          <div class="stack-item"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+          <div class="stack-item"><i class="fa-solid fa-mobile-screen-button"></i><span>Flutter</span></div>
         </div>
       </div>
+
+      <div class="stack__group">
+        <h3 class="stack__group-title" data-i18n="stack.python">Frameworks y librerías de Python</h3>
+        <div class="stack__grid">
+          <div class="stack-item"><i class="fa-solid fa-flask"></i><span>Flask</span></div>
+          <div class="stack-item"><i class="fa-solid fa-bolt"></i><span>FastAPI</span></div>
+          <div class="stack-item"><i class="fa-solid fa-table"></i><span>Pandas</span></div>
+          <div class="stack-item"><i class="fa-solid fa-chart-line"></i><span>Plotly Dash</span></div>
+          <div class="stack-item"><i class="fa-solid fa-layer-group"></i><span>SQLAlchemy</span></div>
+          <div class="stack-item"><i class="fa-solid fa-plug"></i><span>pyodbc</span></div>
+          <div class="stack-item"><i class="fa-solid fa-file-excel"></i><span>openpyxl</span></div>
+        </div>
+      </div>
+
+      <div class="stack__group">
+        <h3 class="stack__group-title" data-i18n="stack.databases">Bases de datos</h3>
+        <div class="stack__grid">
+          <div class="stack-item"><i class="fa-solid fa-database"></i><span>SQL Server</span></div>
+          <div class="stack-item"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
+        </div>
+      </div>
+
+      <div class="stack__group">
+        <h3 class="stack__group-title" data-i18n="stack.vcs">Control de versiones y CI/CD</h3>
+        <div class="stack__grid">
+          <div class="stack-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+          <div class="stack-item"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+          <div class="stack-item"><i class="fa-solid fa-gears"></i><span>GitHub Actions</span></div>
+        </div>
+      </div>
+
+      <div class="stack__group">
+        <h3 class="stack__group-title" data-i18n="stack.data">Datos y visualización</h3>
+        <div class="stack__grid">
+          <div class="stack-item"><i class="fa-solid fa-box-archive"></i><span>ETL</span></div>
+          <div class="stack-item"><i class="fa-solid fa-boxes-stacked"></i><span>ELT</span></div>
+          <div class="stack-item"><i class="fa-solid fa-chart-pie"></i><span>Power BI <small data-i18n="stack.basic">(básico)</small></span></div>
+          <div class="stack-item"><i class="fa-solid fa-file-excel"></i><span>Excel <small data-i18n="stack.basicIntermediate">(básico-intermedio)</small></span></div>
+        </div>
+      </div>
+
+      <div class="stack__group">
+        <h3 class="stack__group-title" data-i18n="stack.ai">Herramientas de IA</h3>
+        <div class="stack__grid">
+          <div class="stack-item"><i class="fa-solid fa-terminal"></i><span>Claude Code</span></div>
+          <div class="stack-item"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Prompt Engineering</span></div>
+        </div>
+      </div>
+
+      <div class="stack__group">
+        <h3 class="stack__group-title" data-i18n="stack.systems">Sistemas y metodologías</h3>
+        <div class="stack__grid">
+          <div class="stack-item"><i class="fa-brands fa-linux"></i><span>Linux</span></div>
+          <div class="stack-item"><i class="fa-solid fa-arrows-spin"></i><span data-i18n="stack.scrum">Scrum / ágiles</span></div>
+        </div>
+      </div>
+
     </div>
   </section>
 
   <!-- ===== CONTACTO ===== -->
   <section id="contacto" class="section contacto">
     <div class="container">
-      <h2 class="section__title">Contacto</h2>
-      <p class="contacto__subtitle">
+      <h2 class="section__title" data-i18n="contact.title">Contacto</h2>
+      <p class="contacto__subtitle" data-i18n="contact.subtitle">
         ¿Tienes un proyecto o una oportunidad en mente? Escríbeme.
       </p>
       <div class="contacto__links">
@@ -239,10 +338,11 @@
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
-    <p>Diseñado y desarrollado por Diego &mdash; <span id="year"></span></p>
+    <p><span data-i18n="footer.text">Diseñado y desarrollado por Diego</span> &mdash; <span id="year"></span></p>
   </footer>
 
   <!-- Scripts propios -->
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

@@ -55,13 +55,11 @@ function updateActiveLink() {
    EFECTO TYPING — hero subtitle
    ============================================= */
 const typedEl = document.getElementById('typedText');
-const phrases = [
-  'Backend Developer',
-  'Python & Flask',
-  'SQL Server',
-  'Ingeniería de datos',
-  'Logística & APIs',
-];
+// Frases según el idioma activo (definidas en i18n.js)
+function getPhrases() {
+  const lang = document.documentElement.lang === 'en' ? 'en' : 'es';
+  return TYPED_PHRASES[lang];
+}
 
 let phraseIndex = 0;
 let charIndex   = 0;
@@ -69,7 +67,9 @@ let isDeleting  = false;
 let typingDelay = 100;
 
 function typeEffect() {
+  const phrases = getPhrases();
   const current = phrases[phraseIndex];
+  charIndex = Math.min(charIndex, current.length);
 
   if (isDeleting) {
     typedEl.textContent = current.slice(0, charIndex - 1);
