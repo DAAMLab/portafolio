@@ -2,7 +2,7 @@
    I18N — traducción español / inglés
    El español vive en el HTML; aquí solo va el inglés.
    Cada elemento con data-i18n="clave" toma su texto de EN[clave].
-   data-i18n-aria y data-i18n-alt traducen aria-label y alt.
+   data-i18n-aria, data-i18n-alt y data-i18n-href traducen aria-label, alt y href.
    ============================================= */
 const EN = {
   // Meta
@@ -24,6 +24,8 @@ const EN = {
   'hero.description': 'Junior developer focused on backend and data: I build robust APIs, data pipelines and solutions that optimize logistics processes.',
   'hero.ctaProjects': 'View projects',
   'hero.ctaContact': 'Contact',
+  'hero.ctaCv': 'Download CV',
+  'hero.cvHref': 'assets/cv/CV_Diego_Anguiano_EN.pdf',
 
   // Sobre mí
   'about.title': 'About me',
@@ -115,6 +117,9 @@ document.querySelectorAll('[data-i18n-aria]').forEach(el => {
 document.querySelectorAll('[data-i18n-alt]').forEach(el => {
   ES[el.dataset.i18nAlt] = el.getAttribute('alt');
 });
+document.querySelectorAll('[data-i18n-href]').forEach(el => {
+  ES[el.dataset.i18nHref] = el.getAttribute('href');
+});
 ES['lang.aria'] = 'Switch to English';
 
 function getLang() {
@@ -139,6 +144,10 @@ function setLang(lang) {
   document.querySelectorAll('[data-i18n-alt]').forEach(el => {
     const value = dict[el.dataset.i18nAlt];
     if (value !== undefined) el.setAttribute('alt', value);
+  });
+  document.querySelectorAll('[data-i18n-href]').forEach(el => {
+    const value = dict[el.dataset.i18nHref];
+    if (value !== undefined) el.setAttribute('href', value);
   });
 
   document.querySelectorAll('.lang-toggle [data-lang]').forEach(span => {

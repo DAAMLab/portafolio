@@ -1,24 +1,47 @@
-# Portafolio — Backend Developer
+# Portafolio — Diego | Backend & Data Developer
 
-Sitio estático personal. HTML/CSS/JS puro, sin dependencias.
+Portafolio personal de un desarrollador junior enfocado en backend y datos: APIs, pipelines de datos y dashboards aplicados a la operación logística.
 
-## Publicar en GitHub Pages
+**Ver el sitio:** https://daamlab.github.io/portafolio/
 
-1. Crea un repositorio en GitHub (p. ej. `portafolio`)
-2. Vincula el repo local:
-   ```bash
-   git remote add origin https://github.com/<tu-usuario>/portafolio.git
-   git checkout -b main
-   git add .
-   git commit -m "feat: portafolio inicial"
-   git push -u origin main
-   ```
-3. En GitHub: **Settings > Pages > Branch: main / root (/)** → Save
-4. En ~1 minuto tu sitio estará en:
-   `https://<tu-usuario>.github.io/portafolio/`
+## Contenido
 
-## Personalizar
+- **Sobre mí**: perfil y áreas de trabajo
+- **Experiencia y educación**
+- **Proyectos**: entre ellos, el dashboard de productividad UPH/CPH
+- **Stack**: Python (Flask, FastAPI, Pandas, Plotly Dash), SQL Server, MySQL, Git y GitHub Actions
+- **CV descargable** en español e inglés
+- **Versión en español e inglés**, con selector de idioma
 
-- Edita `index.html` para cambiar textos, proyectos y links
-- Reemplaza `assets/img/profile.jpg` con tu foto real
-- Colores en `css/styles.css` bajo `:root { --accent: ... }`
+## Tecnologías del sitio
+
+- HTML, CSS y JavaScript puro, sin frameworks ni proceso de build
+- [Font Awesome](https://fontawesome.com/) para los íconos
+- Google Fonts (Space Grotesk y JetBrains Mono)
+- Publicado con GitHub Pages
+
+## Estructura
+
+```
+index.html        Página principal
+css/styles.css    Estilos
+js/main.js        Navegación, animaciones y texto animado del hero
+js/i18n.js        Traducción español / inglés
+assets/img/       Imágenes (foto y capturas de proyectos)
+assets/cv/        CV en PDF (español e inglés)
+```
+
+## Ver en local
+
+No necesita instalación: abre `index.html` en el navegador, o levanta un servidor simple:
+
+```bash
+python -m http.server 8000
+```
+
+y entra a http://localhost:8000.
+
+## Contacto
+
+- GitHub: [DAAMLab](https://github.com/DAAMLab)
+- LinkedIn: [Diego Alejandro Anguiano Morales](https://www.linkedin.com/in/diego-alejandro-anguiano-morales-299351344/)
